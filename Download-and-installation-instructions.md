@@ -13,11 +13,15 @@ Both workflows can be used  with the [artic primers](https://github.com/artic-ne
 
 ## 2.1 Software requirements
 
+
 Software requirements are presented in Table 1. Some software is required regardless of workflow, while some software is only required for “SARS-CoV-2_Assembly_WrapperPlugins”.
+
+
+_Table 1. A list of software required for a functioning workflow._
 
 | Software       | Link          | Required for                       |
 |----------------|---------------|------------------------------------|
-| Geneious Prime | geneious.com  | *Both workflows                    |
-| Python         | python.org    | *Both workflows                    |
+| Geneious Prime | [Geneious Prime](https://www.geneious.com/)  | *Both workflows                    |
+| Python         | [python.org](https://www.python.org/)    | *Both workflows                    |
 | Docker Desktop |               | SARS-CoV-2_Assembly_WrapperPlugins |
-| Nextclade CLI  | Nextclade-cli | SARS-CoV-2_Assembly_WrapperPlugins |
+| Nextclade CLI  | [Nextclade-cli ](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | SARS-CoV-2_Assembly_WrapperPlugins |
