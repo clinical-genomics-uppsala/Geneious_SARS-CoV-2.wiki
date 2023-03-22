@@ -170,4 +170,4 @@ For the *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*, there shoul
 
 * X Sequences Pangolin.txt
 * X Sequences Nextclade.txt
-* a folder called *“nextclade_final_<today’s date>"* containing Nextclade’s output files according to [[https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html|Nextclade’s output files]] .
+* a folder called *“nextclade_final_<today’s date>"* containing Nextclade’s output files according to [Nextclade’s output files](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html).
