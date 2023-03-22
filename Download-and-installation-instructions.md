@@ -31,7 +31,9 @@ _Table 1. A list of software required for a functioning workflow._
 ### 2.2.1 Download the files from GitHub
 
  
-Download the GitHub repository by pressing ‘<> Code’ and ‘Download ZIP’:[[https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2|Geneious_SARS-CoV-2]]. 
+Download the GitHub repository by pressing ‘<> Code’ and ‘Download ZIP’. 
+
 
 Or use git clone:
+
     git clone https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2.git
