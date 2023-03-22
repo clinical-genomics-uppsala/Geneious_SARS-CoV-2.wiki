@@ -25,3 +25,13 @@ _Table 1. A list of software required for a functioning workflow._
 | Python         | [python.org](https://www.python.org/)    | *Both workflows                    |
 | Docker Desktop |               | SARS-CoV-2_Assembly_WrapperPlugins |
 | Nextclade CLI  | [Nextclade-cli ](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | SARS-CoV-2_Assembly_WrapperPlugins |
+
+## 2.2 Setting up the workflows
+
+### 2.2.1 Download the files from GitHub
+
+ 
+Download the GitHub repository by pressing ‘<> Code’ and ‘Download ZIP’:[[https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2|Geneious_SARS-CoV-2]]. 
+
+Or use git clone:
+    git clone https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2.git
