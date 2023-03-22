@@ -1,4 +1,4 @@
-# 1. Introduction 
+# 1 Introduction 
 
 This is a workflow for [Geneious Prime](https://www.geneious.com/) that automates the bioinformatics analysis of SARS-CoV-2 genomes from Nanopore data. The workflow runs on FASTQ files and outputs SARS-CoV-2 consensus genome sequences. For instructions on how to perform basecalling on nanopore data and generate FASTQ files see [Nanopore's instructions.](https://nanoporetech.com/how-it-works/basecalling)
 
@@ -7,3 +7,17 @@ There are two workflows available, “SARS-CoV-2_Assembly_Basic” and “SARS-C
 - “SARS-CoV-2_Assembly_WrapperPlugins” also includes pango-lineage assignment, using [pangolin](https://cov-lineages.org/) and clade assignment, mutations calling and quality checks using [Nextclade ](https://clades.nextstrain.org/) as plugins in the workflow. 
 
 Both workflows can be used  with the [artic primers](https://github.com/artic-network/artic-ncov2019) and [midnight primers](https://academic.oup.com/biomethods/article/5/1/bpaa014/5873518). The workflows are designed to work on Windows, Linux and Mac OS.
+
+# 2 Files, Software & Set-up
+
+
+## 2.1 Software requirements
+
+Software requirements are presented in Table 1. Some software is required regardless of workflow, while some software is only required for “SARS-CoV-2_Assembly_WrapperPlugins”.
+
+| Software       | Link          | Required for                       |
+|----------------|---------------|------------------------------------|
+| Geneious Prime | geneious.com  | *Both workflows                    |
+| Python         | python.org    | *Both workflows                    |
+| Docker Desktop |               | SARS-CoV-2_Assembly_WrapperPlugins |
+| Nextclade CLI  | Nextclade-cli | SARS-CoV-2_Assembly_WrapperPlugins |
