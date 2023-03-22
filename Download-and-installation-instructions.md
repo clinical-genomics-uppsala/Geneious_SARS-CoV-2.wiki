@@ -41,4 +41,4 @@ Or use git clone:
 
 ### 2.2.2 Import data to Geneious
 
-The workflow is designed to work with the structure presented in Figure X. At the folder overview at the left side, select **Local** (or select a subfolder of your choice). Press **Add > Import Folder…*** and select the folder "*SARS-CoV-2_public_workflows*" available in the folder downloaded from GitHub.
+The workflow is designed to work with the structure presented in Figure X. At the folder overview at the left side, select **Local** (or select a subfolder of your choice). Press **Add > Import Folder…** and select the folder "*SARS-CoV-2_public_workflows*" available in the folder downloaded from GitHub.
