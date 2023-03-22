@@ -69,3 +69,23 @@ Double-click **Trim using BBDuk**. In the window *“Edit Trim using BBDuk”*, 
 
  
 _Note: If you plan to use both sets of primers and don’t want to manually select the primers set each time you switch between them, it is possible to create two workflows where each workflow has selected one set of primers each. One way to do this is to go to “Manage Workflows”, select the imported workflow and click **Copy**. You can edit the name of the copied workflow and choose a different set of primers for this workflow._
+
+
+**Alignment/Assembly -> Map to Reference**
+
+Double-click **Alignment/Assembly -> Map to Reference**. Ensure that the reference sequence has been selected. If it says _automatic_, select **Choose…** and add the reference sequence _"NC_045512.fasta"_. Select **Apply & Close**.
+
+
+**Annotate from Database (1)**
+
+Double-click the first out of the two steps called *“Annotate from Database”*. In the window *“Edit Annotate from Database”*, click on **Reference Features** (located right of **Source:**). Go to the folder *“Annotation_Features”* and select the subfolder *“Common mutations”*. Select **Apply & Close**.
+
+
+**Annotate from Database (2)**
+
+Double-click the second out of the two steps called *“Annotate from Database”*. In the window *“Edit Annotate from Database”*, click on **Reference Features** (located right of **Source:**). Go to the folder *“Annotation_Features”* and select the subfolder *“Mutations of interest”*. Select **Apply & Close**.
+
+
+**Export**
+
+In *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* this only applies to the last step, while in *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”* there are three steps called “Export” where the modification must be repeated for each. Double click the step **Export**. Select **Browse** next to the option *“Export to Folder”*. Select a folder on your computer where you want your final results of the workflow to be located. Select **Apply & Close**.
