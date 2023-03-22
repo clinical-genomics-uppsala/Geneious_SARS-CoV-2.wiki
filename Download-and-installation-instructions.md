@@ -62,8 +62,10 @@ Double-click the workflow and the window *“Edit Workflow”* should appear (Fi
 * **Export**
 
 
+
 **Trim using BBDuk**
 
 Double-click **Trim using BBDuk**. In the window *“Edit Trim using BBDuk”*, select **Choose…** under **Trim Adapters > Adapters**. Select *“Primer Sars-CoV-2 Artic”* or *“Primer Sars-CoV-2 Midnight1200”* depending on which set of primers you plan to use. Select **Apply & Close**.
 
-    _Note: If you plan to use both sets of primers and don’t want to manually select the primers set each time you switch between them, it is possible to create two workflows where each workflow has selected one set of primers each. One way to do this is to go to “Manage Workflows”, select the imported workflow and click **Copy**. You can edit the name of the copied workflow and choose a different set of primers for this workflow._
+ 
+_Note: If you plan to use both sets of primers and don’t want to manually select the primers set each time you switch between them, it is possible to create two workflows where each workflow has selected one set of primers each. One way to do this is to go to “Manage Workflows”, select the imported workflow and click **Copy**. You can edit the name of the copied workflow and choose a different set of primers for this workflow._
