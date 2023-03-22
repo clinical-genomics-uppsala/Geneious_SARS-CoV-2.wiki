@@ -142,3 +142,32 @@ _**Path for output files:**_ This is a path of your choice, where you’d like t
 
 
 Finally, a folder where to export the result files of the two plugins should be specified. Two positions under the pangolin step, there is a step called **Export**. Double click on it. In the window *“Edit Export”*, go to the line “Export to Folder” and select **Browse** to specify the output folder of your results. Repeat the same procedure with the step *“Export”*, located two positions under the Nextclade step.
+
+
+# 3 Running the workflow in Geneious
+
+## 3.1 Run the workflow
+
+Select the FASTQ file(s) to analyse. Then proceed to **Tools > Workflows > _name of the workflow_**  and press **OK**.
+
+
+## 3.2 Output data
+
+Once the workflow has completed running, new output files should have been generated. 
+
+
+Three subfolders have been created from where the input FASTQ-files were located:
+
+* Read Mappings
+* Consensus
+* Reports (only plugin workflow)
+
+
+The consensus file(s) in fasta-format will also have been exported to the folder selected in the workflow.
+
+
+For the *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*, there should also be:
+
+* X Sequences Pangolin.txt
+* X Sequences Nextclade.txt
+* a folder called *“nextclade_final_<today’s date>"* containing Nextclade’s output files according to [[https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html|Nextclade’s output files]] .
