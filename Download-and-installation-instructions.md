@@ -42,3 +42,21 @@ Or use git clone:
 ### 2.2.2 Import data to Geneious
 
 The workflow is designed to work with the structure presented in Figure X. At the folder overview at the left side, select **Local** (or select a subfolder of your choice). Press **Add > Import Folder…** and select the folder "*SARS-CoV-2_public_workflows*" available in the folder downloaded from GitHub.
+
+
+### 2.2.3 Import the workflow to Geneious
+
+
+Select **Tools > Workflows > Manage Workflows…**
+
+
+Click on **Import** and then select the **.workflow** file that you want to use, *“SARS-CoV-2_Assembly_Basic”* or *“SARS-CoV-2_Assembly_WrapperPlugins”*. Once imported, the workflow should appear at the bottom of the list of existing workflows.
+
+
+Next ensure that the different steps of the workflow are linked to the files imported in section 2.2.2 
+Double-click the workflow and the window *“Edit Workflow”* should appear (Figure X). The steps that may need manual editing are:
+* Trim using BBDuk
+* Alignment/Assembly -> Map to Reference
+* Annotate from Database (1)
+* Annotate from Database (2)
+* Export
