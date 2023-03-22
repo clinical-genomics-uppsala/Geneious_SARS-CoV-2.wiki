@@ -59,7 +59,7 @@ Double-click the workflow and the window *“Edit Workflow”* should appear (Fi
 * **Alignment/Assembly -> Map to Reference**
 * **Annotate from Database (1)**
 * **Annotate from Database (2)**
-* **Export**
+* **Export (last step)**
 
 
 
@@ -86,9 +86,9 @@ Double-click the first out of the two steps called *“Annotate from Database”
 Double-click the second out of the two steps called *“Annotate from Database”*. In the window *“Edit Annotate from Database”*, click on **Reference Features** (located right of **Source:**). Go to the folder *“Annotation_Features”* and select the subfolder *“Mutations of interest”*. Select **Apply & Close**.
 
 
-**Export**
+**Export (last step)**
 
-In *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* this only applies to the last step, while in *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”* there are three steps called “Export” where the modification must be repeated for each. Double click the step **Export**. Select **Browse** next to the option *“Export to Folder”*. Select a folder on your computer where you want your final results of the workflow to be located. Select **Apply & Close**.
+Double click the step **Export** located at the end of the workflow. Select **Browse** next to the option *“Export to Folder”*. Select a folder on your computer where you want your final results of the workflow to be located. Select **Apply & Close**.
 
 
 
@@ -107,3 +107,38 @@ The plugins with installation instructions are available at these repositories:
 * [Nextclade](https://github.com/clinical-genomics-uppsala/Geneious_Nextclade_wrapper)  
 
 Select the relevant plugins depending on your operating system. Ensure that the plugins are successfully imported to Geneious. They should be visible under **Tools**.
+
+
+### 2.3.2 Add the plugins to the workflow
+
+
+Select **Tools > Workflows > Manage Workflows…**
+
+
+Double-click the workflow *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*.
+
+
+A box with all the steps of the workflow should be displayed.
+
+
+Select the the step that’s below to where the plugin should be (Figure X) and press **+ Add Step**.
+
+
+The plugins can be found if selecting **Add Operation (from x available)...**
+
+
+The two plugin steps should now be located in the correct part of the workflow (Figure X). If the steps are positioned in the wrong order, you can drag them to the correct position.
+
+
+The plugins have some user options that need to be specified. This is done by double clicking on the plugin and a new box will be displayed. 
+
+**For the pangolin plugin**
+_**Docker path:**_ The path to docker installation source.
+_**Geneious data path:**_ Set this path to the folder *“transient”* in your local Geneious directory.  E.g. _*D:\Geneious 2021.1 Data\transient*_
+
+**For the Nextclade plugin**
+_**Nextclade path:**_ The path to the Nextclade installation source.
+_**Path for output files:**_ This is a path of your choice, where you’d like the Nextclade output files to be located.
+
+
+Finally, a folder where to export the result files of the two plugins should be specified. Two positions under the pangolin step, there is a step called **Export**. Double click on it. In the window *“Edit Export”*, go to the line “Export to Folder” and select **Browse** to specify the output folder of your results. Repeat the same procedure with the step *“Export”*, located two positions under the Nextclade step.
