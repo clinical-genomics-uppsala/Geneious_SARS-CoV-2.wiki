@@ -50,13 +50,20 @@ The workflow is designed to work with the structure presented in Figure X. At th
 Select **Tools > Workflows > Manage Workflows…**
 
 
-Click on **Import** and then select the **.workflow** file that you want to use, *“SARS-CoV-2_Assembly_Basic”* or *“SARS-CoV-2_Assembly_WrapperPlugins”*. Once imported, the workflow should appear at the bottom of the list of existing workflows.
+Click on **Import** and then select the **.geneiousWorkflow* file that you want to use, *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* or *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*. Once imported, the workflow should appear at the bottom of the list of existing workflows.
 
 
 Next ensure that the different steps of the workflow are linked to the files imported in section 2.2.2 
 Double-click the workflow and the window *“Edit Workflow”* should appear (Figure X). The steps that may need manual editing are:
-* Trim using BBDuk
-* Alignment/Assembly -> Map to Reference
-* Annotate from Database (1)
-* Annotate from Database (2)
-* Export
+* **Trim using BBDuk**
+* **Alignment/Assembly -> Map to Reference**
+* **Annotate from Database (1)**
+* **Annotate from Database (2)**
+* **Export**
+
+
+**Trim using BBDuk**
+
+Double-click **Trim using BBDuk**. In the window *“Edit Trim using BBDuk”*, select **Choose…** under **Trim Adapters > Adapters**. Select *“Primer Sars-CoV-2 Artic”* or *“Primer Sars-CoV-2 Midnight1200”* depending on which set of primers you plan to use. Select **Apply & Close**.
+
+    _Note: If you plan to use both sets of primers and don’t want to manually select the primers set each time you switch between them, it is possible to create two workflows where each workflow has selected one set of primers each. One way to do this is to go to “Manage Workflows”, select the imported workflow and click **Copy**. You can edit the name of the copied workflow and choose a different set of primers for this workflow._
