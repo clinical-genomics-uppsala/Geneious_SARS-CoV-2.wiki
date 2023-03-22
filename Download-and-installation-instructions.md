@@ -37,3 +37,8 @@ Download the GitHub repository by pressing ‘<> Code’ and ‘Download ZIP’.
 Or use git clone:
 
     git clone https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2.git
+
+
+### 2.2.2 Import data to Geneious
+
+The workflow is designed to work with the structure presented in Figure X. At the folder overview at the left side, select *Local* (or select a subfolder of your choice). Press *Add > Import Folder…* and select the folder *SARS-CoV-2_public_workflows* available in the folder downloaded from GitHub.
