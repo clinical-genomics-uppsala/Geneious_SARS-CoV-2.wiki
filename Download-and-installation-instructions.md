@@ -50,11 +50,12 @@ The workflow is designed to work with the structure presented in Figure X. At th
 Select **Tools > Workflows > Manage Workflows…**
 
 
-Click on **Import** and then select the **.geneiousWorkflow* file that you want to use, *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* or *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*. Once imported, the workflow should appear at the bottom of the list of existing workflows.
+Click on **Import** and then select the *.geneiousWorkflow* file that you want to use, *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* or *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*. Once imported, the workflow should appear at the bottom of the list of existing workflows.
 
 
 Next ensure that the different steps of the workflow are linked to the files imported in section 2.2.2 
-Double-click the workflow and the window *“Edit Workflow”* should appear (Figure X). The steps that may need manual editing are:
+
+Double-click the workflow and the window *“Edit Workflow”* should appear (Figure 2). The steps that may need manual editing are:
 * **Trim using BBDuk**
 * **Alignment/Assembly -> Map to Reference**
 * **Annotate from Database (1)**
@@ -121,7 +122,7 @@ Double-click the workflow *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflo
 A box with all the steps of the workflow should be displayed.
 
 
-Select the the step that’s below to where the plugin should be (Figure X) and press **+ Add Step**.
+Select the step that’s below to where the plugin should be (Figure X) and press **+ Add Step**.
 
 
 The plugins can be found if selecting **Add Operation (from x available)...**
