@@ -89,3 +89,21 @@ Double-click the second out of the two steps called *“Annotate from Database�
 **Export**
 
 In *“SARS-CoV-2_Assembly_Basic.geneiousWorkflow”* this only applies to the last step, while in *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”* there are three steps called “Export” where the modification must be repeated for each. Double click the step **Export**. Select **Browse** next to the option *“Export to Folder”*. Select a folder on your computer where you want your final results of the workflow to be located. Select **Apply & Close**.
+
+
+
+## 2.3 Add the plugins for the “SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”
+If you are using the basic workflow without the pango-lineage assignment plugin (*SARS-CoV-2_Assembly_Basic.geneiousWorkflow*), you can skip ahead to section “3 Running the workflow in Geneious”.
+
+If you want to use the workflow called *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”* some additional steps are necessary.
+
+
+
+### 2.3.1 Import the plugins to Geneious
+
+The plugins with installation instructions are available at these repositories:
+
+* [pangolin](https://github.com/clinical-genomics-uppsala/Geneious_pangolin_wrapper)  
+* [Nextclade](https://github.com/clinical-genomics-uppsala/Geneious_Nextclade_wrapper)  
+
+Select the relevant plugins depending on your operating system. Ensure that the plugins are successfully imported to Geneious. They should be visible under **Tools**.
