@@ -170,5 +170,5 @@ The consensus file(s) in fasta-format will also have been exported to the folder
 For the *“SARS-CoV-2_Assembly_WrapperPlugins.geneiousWorkflow”*, there should also be:
 
 * X Sequences Pangolin.txt
-* X Sequences Nextclade.txt
-* a folder called *“nextclade_final_<today’s date>"* containing Nextclade’s output files according to [Nextclade’s output files](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html).
+* X Sequences Nextclade_final.tsv (Windows) or Nextclade_final.csv (linux/mac)
+* a folder called *“nextclade_<today’s date>"* containing Nextclade’s output files according to [Nextclade’s output files](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html).
