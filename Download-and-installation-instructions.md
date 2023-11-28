@@ -7,9 +7,10 @@ This is a workflow for [Geneious Prime](https://www.geneious.com/) that automate
 There are two workflows available:
 
 * _“SARS-CoV-2⎽Assembly_Basic”_ performs basic analysis including trimming, mapping, consensus generation and annotation. 
-* _“SARS-CoV-2⎽Assembly⎽WrapperPlugins”_ also includes pango-lineage assignment, using pangolin [(O’Toole et al., 2021)](https://www.zotero.org/google-docs/?UEZ3h6) and clade assignment, mutation calling and quality checks using Nextclade [(Hadfield et al., 2018)](https://www.zotero.org/google-docs/?DnxUvJ) as wrapper plugins in the workflow. 
+* _“SARS-CoV-2⎽Assembly⎽WrapperPlugins”_ also includes pango-lineage assignment, using pangolin (O’Toole et al., 2021) and clade assignment, mutation calling and quality checks using Nextclade (Hadfield et al., 2018) as wrapper plugins in the workflow. 
 
-Both workflows can be used with the ARTIC primers [(Quick, 2020)](https://www.zotero.org/google-docs/?1gZxGZ) or midnight primers [(Freed et al., 2020)](https://www.zotero.org/google-docs/?AavMqD). The workflows are designed to work on Windows, Linux and Mac OS.
+Both workflows can be used with the ARTIC primers (Quick, 2020) or midnight primers (Freed et al., 2020). The workflows are designed to work on Windows, Linux and Mac OS.
+
 
 
 ## 2 Files, Software & Set-up
@@ -26,6 +27,8 @@ _Table 1. A list of software required for a functioning workflow._
 | Python     	| [python.org](https://www.python.org/downloads/)                                               	| Windows, Linux, Mac OS | Both                           	|
 | Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                 	| Windows            	| SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 | Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+
+
 
 ### 2.2 Setting up the workflows
 
@@ -47,6 +50,8 @@ The workflow is designed to work with the folder structure presented in Figure 1
 
 _Figure 1. An illustration on what the folder structure will look like when imported into Geneious._
 
+
+
 #### 2.2.3 Import the workflow to Geneious
 
 **Select Tools > *Workflows > Manage Workflows…**
@@ -66,6 +71,8 @@ Double-click on the workflow and the window “Edit Workflow” should appear (F
 
 _Figure 2. The steps that may require manual modifications have been highlighted. Note that “SARS-CoV-2⎽Assembly⎽WrapperPlugins” looks slightly different but contains the same steps that need the same type of modifications._
 
+
+
 **Trim using BBDuk**
 
 *Note: If your version of Geneious Prime is older than 2023.0, you may have to install BBDuk by downloading the [plugin from Geneious’s website](https://www.geneious.com/plugins/bbduk/), and add it to your Geneious Prime software.
@@ -76,6 +83,8 @@ Double-click “Trim using BBDuk”. In the window “Edit Trim using BBDuk”, 
 
 *Note: If you plan to use both sets of primers and don’t want to manually select the primers set everytime you switch between them, it is possible to create two workflows where each workflow has selected one set of primers each. One way to do this is to go to **Manage Workflows**, select the imported workflow and click **Copy**. You can edit the name of the copied workflow and choose a different set of primers for this workflow.
 
+
+
 **Align/Assemble -> Map to Reference**
 
 The alignment step uses Minimap2. If it is not already installed, go to Tools -> Plugins and under “Available plugins”, the plugin named Minimap should be available for installation. It is also possible to download and install Minimap into Geneious Prime at [geneious.com/plugins/minimap2](https://www.geneious.com/plugins/minimap2/).
@@ -83,20 +92,29 @@ Double-click “Align/Assemble -> Map to Reference”. Ensure that the reference
 
 ![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/mapper.png)
 
+
+
 **Annotate from Database (1)**
 
 Double-click the first out of the two steps called “Annotate from Database”. In the window “Edit Annotate from Database”, click on **Reference Features** (located right of **Source:**). Go to the folder _Annotation⎽Features_ and select the subfolder _Common mutations_. Select **Apply & Close**.
 
 ![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/commonMutations.png)
 
+
+
 **Annotate from Database (2)**
 
 Double-click the second out of the two steps called “Annotate from Database”. In the window “Edit Annotate from Database”, click on **Reference Features** (located right of **Source:**). Go to the folder _Annotation⎽Features_ and select the subfolder _Mutations of interest_. Select **Apply & Close**.
+
 ![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/mutationsOfInterest.png)
+
+
 
 **Use your own annotation features**
 
 It is possible to use your own annotation features and select those instead for the annotation step. If you are only using one folder with annotation features, you can delete one annotation step from the workflow (select the step and press “Delete step”).
+
+
 
 **Export (last step)**
 
@@ -109,6 +127,8 @@ Double click the step “Export” located at the end of the workflow. Select **
 If you are using the basic workflow (_SARS-CoV-2⎽Assembly⎽Basic.geneiousWorkflow_), you can skip ahead to section “3 Running the workflow in Geneious”.
 
 If you want to use the workflow called “SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow” some additional steps are necessary.
+
+
 
 #### 2.3.1 Import the plugins to Geneious
 
@@ -154,9 +174,13 @@ The plugins have some user options that need to be specified. This is done by do
 
 ![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/nextcladePaths.png)
 
+
+
 **Export**
 
 Finally, a folder where to export the reports from the two plugins should be specified. Two positions under the pangolin step, there is a step called “Export”. Double click on it. In the window “Edit Export”, go to the line “Export to Folder” and select **Browse** to specify the output folder of your results. Repeat the same procedure with the step “Export”, located two positions under the Nextclade step.
+
+
 
 ## 3 Running the workflow in Geneious
 
