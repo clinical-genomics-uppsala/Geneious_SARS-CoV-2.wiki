@@ -1,6 +1,6 @@
-#Geneious workflow for SARS-CoV-2 genome assembly - Download and installation instructions
+# Geneious workflow for SARS-CoV-2 genome assembly - Download and installation instructions
 
-##1 Introduction
+## 1 Introduction
 
 This is a workflow for [Geneious Prime](https://www.geneious.com/) that automates the bioinformatics analysis of SARS-CoV-2 genomes from Nanopore data. The workflow runs on FASTQ files and outputs SARS-CoV-2 consensus genome sequences. For instructions on how to perform basecalling on Nanopore data and generate FASTQ files see [Nanopore's instructions](https://nanoporetech.com/how-it-works/basecalling).
 
@@ -12,9 +12,9 @@ There are two workflows available:
 Both workflows can be used with the ARTIC primers [(Quick, 2020)](https://www.zotero.org/google-docs/?1gZxGZ) or midnight primers [(Freed et al., 2020)](https://www.zotero.org/google-docs/?AavMqD). The workflows are designed to work on Windows, Linux and Mac OS.
 
 
-##2 Files, Software & Set-up
+## 2 Files, Software & Set-up
 
-###2.1 Software requirements
+### 2.1 Software requirements
 
 Software requirements are presented in Table 1. Some software is required regardless of workflow, while some software is only required for “SARS-CoV-2⎽Assembly⎽WrapperPlugins”.
 
@@ -27,9 +27,9 @@ _Table 1. A list of software required for a functioning workflow._
 | Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                 	| Windows            	| SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 | Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 
-###2.2 Setting up the workflows
+### 2.2 Setting up the workflows
 
-####2.2.1 Download the files from GitHub 
+#### 2.2.1 Download the files from GitHub 
 
 Download the GitHub repository by pressing ‘<> Code’ and ‘Download ZIP’
 
@@ -39,7 +39,7 @@ Or use git clone:
 git clone https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2.git
 ```
 
-####2.2.2 Import data to Geneious
+#### 2.2.2 Import data to Geneious
 
 The workflow is designed to work with the folder structure presented in Figure 1. At the left side panel in Geneious Prime, select Local (or select a subfolder of your choice). Press **Add > Import Folder…** and select the folder “SARS-CoV-2⎽public⎽workflows” in the folder downloaded from GitHub.
 
@@ -47,7 +47,7 @@ The workflow is designed to work with the folder structure presented in Figure 1
 
 _Figure 1. An illustration on what the folder structure will look like when imported into Geneious._
 
-####2.2.3 Import the workflow to Geneious
+#### 2.2.3 Import the workflow to Geneious
 
 **Select Tools > *Workflows > Manage Workflows…**
 
@@ -104,13 +104,13 @@ Double click the step “Export” located at the end of the workflow. Select **
 
 ![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/exportFolder.png)
 
-###2.3 Add the plugins for the “SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow”
+### 2.3 Add the plugins for the “SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow”
 
 If you are using the basic workflow (_SARS-CoV-2⎽Assembly⎽Basic.geneiousWorkflow_), you can skip ahead to section “3 Running the workflow in Geneious”.
 
 If you want to use the workflow called “SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow” some additional steps are necessary.
 
-####2.3.1 Import the plugins to Geneious
+#### 2.3.1 Import the plugins to Geneious
 
 The plugins with installation instructions are available at these Github repositories:
 
@@ -119,7 +119,7 @@ The plugins with installation instructions are available at these Github reposit
 
 Select the relevant plugins depending on your operating system. Ensure that the plugins are successfully imported into Geneious. They should be visible under **Tools**.
 
-####2.3.2 Add the plugins to the workflow
+#### 2.3.2 Add the plugins to the workflow
 
 Select **Tools > Workflows > Manage Workflows…**
 
@@ -158,15 +158,15 @@ The plugins have some user options that need to be specified. This is done by do
 
 Finally, a folder where to export the reports from the two plugins should be specified. Two positions under the pangolin step, there is a step called “Export”. Double click on it. In the window “Edit Export”, go to the line “Export to Folder” and select **Browse** to specify the output folder of your results. Repeat the same procedure with the step “Export”, located two positions under the Nextclade step.
 
-##3 Running the workflow in Geneious
+## 3 Running the workflow in Geneious
 
-###3.1 Run the workflow
+### 3.1 Run the workflow
 
 Import the FASTQ file(s) that are to be analysed into Geneious. One way to do this is to click “Add”, followed by  “Import Files…” or “Import Folder…” and choose the FASTQ file(s). The imported files should then be visible in the left-hand panel in Geneious.
 
 Select the FASTQ file(s) to analyse. Then proceed to **Tools > Workflows > “name of the workflow”** and press **OK**.
 
-###3.2 Output data
+### 3.2 Output data
 
 Once the workflow has completed running, new output files should have been generated. 
 
@@ -185,7 +185,7 @@ For the _“SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow”_, there s
 * X Sequences Nextclade.txt
 * a folder called “nextclade⎽analysis⎽<today’s date> containing Nextclade’s output files according to [Nextclade's output files](https://docs.nextstrain.org/projects/nextclade/en/stable/user/output-files.html).
 
-##References
+## References
  
 Freed, N.E. et al. (2020) ‘Rapid and inexpensive whole-genome sequencing of SARS-CoV-2 using 1200 bp tiled amplicons and Oxford Nanopore Rapid Barcoding’, Biology Methods & Protocols, 5(1), p. bpaa014. Available at: https://doi.org/10.1093/biomethods/bpaa014.
 
