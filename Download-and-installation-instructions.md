@@ -1,13 +1,15 @@
 #Geneious workflow for SARS-CoV-2 genome assembly - Download and installation instructions
-##1 Introduction 
+
+##1 Introduction
+
 This is a workflow for [Geneious Prime](https://www.geneious.com/) that automates the bioinformatics analysis of SARS-CoV-2 genomes from Nanopore data. The workflow runs on FASTQ files and outputs SARS-CoV-2 consensus genome sequences. For instructions on how to perform basecalling on Nanopore data and generate FASTQ files see [Nanopore's instructions](https://nanoporetech.com/how-it-works/basecalling).
 
 There are two workflows available:
+
 * _“SARS-CoV-2⎽Assembly_Basic”_ performs basic analysis including trimming, mapping, consensus generation and annotation. 
 * _“SARS-CoV-2⎽Assembly⎽WrapperPlugins”_ also includes pango-lineage assignment, using pangolin [(O’Toole et al., 2021)](https://www.zotero.org/google-docs/?UEZ3h6) and clade assignment, mutation calling and quality checks using Nextclade [(Hadfield et al., 2018)](https://www.zotero.org/google-docs/?DnxUvJ) as wrapper plugins in the workflow. 
 
 Both workflows can be used with the ARTIC primers [(Quick, 2020)](https://www.zotero.org/google-docs/?1gZxGZ) or midnight primers [(Freed et al., 2020)](https://www.zotero.org/google-docs/?AavMqD). The workflows are designed to work on Windows, Linux and Mac OS.
-
 
 
 ##2 Files, Software & Set-up
@@ -185,7 +187,10 @@ For the _“SARS-CoV-2⎽Assembly⎽WrapperPlugins.geneiousWorkflow”_, there s
 
 ##References
  
-[Freed, N.E. et al. (2020) ‘Rapid and inexpensive whole-genome sequencing of SARS-CoV-2 using 1200 bp tiled amplicons and Oxford Nanopore Rapid Barcoding’, Biology Methods & Protocols, 5(1), p. bpaa014. Available at: https://doi.org/10.1093/biomethods/bpaa014.](https://www.zotero.org/google-docs/?EPxxEd)
-[Hadfield, J. et al. (2018) ‘Nextstrain: real-time tracking of pathogen evolution’, Bioinformatics (Oxford, England), 34(23), pp. 4121–4123. Available at: https://doi.org/10.1093/bioinformatics/bty407.](https://www.zotero.org/google-docs/?EPxxEd)
-[O’Toole, Á. et al. (2021) ‘Assignment of epidemiological lineages in an emerging pandemic using the pangolin tool’, Virus Evolution, 7(2), p. veab064. Available at: https://doi.org/10.1093/ve/veab064.](https://www.zotero.org/google-docs/?EPxxEd)
-[Quick, J. (2020) ‘nCoV-2019 sequencing protocol v3 (LoCost)’. Available at: https://www.protocols.io/view/ncov-2019-sequencing-protocol-v3-locost-bh42j8ye (Accessed: 29 March 2023).](https://www.zotero.org/google-docs/?EPxxEd)
+Freed, N.E. et al. (2020) ‘Rapid and inexpensive whole-genome sequencing of SARS-CoV-2 using 1200 bp tiled amplicons and Oxford Nanopore Rapid Barcoding’, Biology Methods & Protocols, 5(1), p. bpaa014. Available at: https://doi.org/10.1093/biomethods/bpaa014.
+
+Hadfield, J. et al. (2018) ‘Nextstrain: real-time tracking of pathogen evolution’, Bioinformatics (Oxford, England), 34(23), pp. 4121–4123. Available at: https://doi.org/10.1093/bioinformatics/bty407.
+
+O’Toole, Á. et al. (2021) ‘Assignment of epidemiological lineages in an emerging pandemic using the pangolin tool’, Virus Evolution, 7(2), p. veab064. Available at: https://doi.org/10.1093/ve/veab064.
+
+Quick, J. (2020) ‘nCoV-2019 sequencing protocol v3 (LoCost)’. Available at: https://www.protocols.io/view/ncov-2019-sequencing-protocol-v3-locost-bh42j8ye (Accessed: 29 March 2023).
