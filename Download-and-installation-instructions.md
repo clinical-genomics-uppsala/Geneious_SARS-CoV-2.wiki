@@ -25,7 +25,7 @@ _Table 1. A list of software required for a functioning workflow._
 |----------------|---------------------------------------------------------------------------------------------------|------------------------|------------------------------------|
 | Geneious Prime | [geneious.com](https://www.geneious.com/features/)                                            	| Windows, Linux, Mac OS | Both                           	|
 | Python     	| [python.org](https://www.python.org/downloads/)                                               	| Windows, Linux, Mac OS | Both                           	|
-| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                 	| Windows            	| SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                 	| Windows, Linux, Mac             	| SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 | Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 
 
@@ -162,9 +162,7 @@ The plugins have some user options that need to be specified. This is done by do
 
 **Docker path:** The path to docker executable.
 
-**Geneious data path:** Set this path to the folder _transient_ in your local Geneious directory.
-
-![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/pangolinPaths.png)
+![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/pangolinPath_edited.png)
 
 **For the Nextclade plugin:**
 
