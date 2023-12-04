@@ -24,7 +24,7 @@ _Table 1. A list of software required for a functioning workflow._
 | Software   	| Link                                                                                          	| Operating System   	| Workflow                       	|
 |----------------|---------------------------------------------------------------------------------------------------|------------------------|------------------------------------|
 | Geneious Prime | [geneious.com](https://www.geneious.com/features/)                                            	| Windows, Linux, Mac OS | Both                           	|
-| Python     	| [python.org](https://www.python.org/downloads/)                                               	| Windows, Linux, Mac OS | Both                           	|
+| Python     	| [python.org](https://www.python.org/downloads/)                                               	| Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins                           	|
 | Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                 	| Windows, Linux, Mac             	| SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 | Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 
