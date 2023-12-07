@@ -22,13 +22,12 @@ Software requirements are presented in Table 1. Some software is required regard
 
 _Table 1. A list of software required for a functioning workflow._
 
-| Software  	 | Link                                                                                     		 | Operating System  	 | Workflow                  		 |
-|----------------|---------------------------------------------------------------------------------------------------|------------------------|------------------------------------|
-| Geneious Prime | [geneious.com](https://www.geneious.com/features/)                                       		 | Windows, Linux, Mac OS | Both                      		 |
-| Python		 | [python.org](https://www.python.org/downloads/)                                          		 | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins                      		 |
-| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                            		 | Windows, Linux, Mac        		 | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
-| Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | Windows, Linux, Mac OS | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
-
+| Software       | Link                                                                                              | Workflow                           |
+|----------------|---------------------------------------------------------------------------------------------------|------------------------------------|
+| Geneious Prime | [geneious.com](https://www.geneious.com/features/)                                                | Both                               |
+| Python         | [python.org](https://www.python.org/downloads/)                                                   | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+| Docker Desktop | [docker.com](https://www.docker.com/products/docker-desktop/)                                     | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
+| Nextclade CLI  | [Nextclade-cli](https://docs.nextstrain.org/projects/nextclade/en/stable/user/nextclade-cli.html) | SARS-CoV-2⎽Assembly⎽WrapperPlugins |
 
 
 ### 2.2 Setting up the workflows
@@ -135,8 +134,11 @@ If you want to use the workflow called “SARS-CoV-2⎽Assembly⎽WrapperPlugins
 
 The plugins with installation instructions are available at these Github repositories:
 
-*[Geneious_pangolin_wrapper](https://github.com/clinical-genomics-uppsala/Geneious_pangolin_wrapper)
-*[Geneious_Nextclade_wrapper](https://github.com/clinical-genomics-uppsala/Geneious_Nextclade_wrapper)
+
+* [Geneious_pangolin_wrapper](https://github.com/clinical-genomics-uppsala/Geneious_pangolin_wrapper)
+
+* [Geneious_Nextclade_wrapper](https://github.com/clinical-genomics-uppsala/Geneious_Nextclade_wrapper)
+
 
 Select the relevant plugins depending on your operating system. Ensure that the plugins are successfully imported into Geneious. They should be visible under **Tools**.
 
