@@ -46,7 +46,7 @@ git clone https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2.git
 
 The workflow is designed to work with the folder structure presented in Figure 1. At the left side panel in Geneious Prime, select Local (or select a subfolder of your choice). Press **Add > Import Folder…** and select the folder “SARS-CoV-2⎽public⎽workflows” in the folder downloaded from GitHub.
 
-![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/map_overview.png)
+![](https://github.com/clinical-genomics-uppsala/Geneious_SARS-CoV-2/blob/main/Images/folder_overview.png)
 
 _Figure 1. An illustration on what the folder structure will look like when imported into Geneious._
 
