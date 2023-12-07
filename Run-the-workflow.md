@@ -1,5 +1,7 @@
 ## 3 Running the workflow in Geneious
 
+We provide a test data set to validate the workflows. They are 18 fastq (Accession PRJNA1048178) files of different SARS-S-CoV-2 lineages. The data is available at [NCBI](https://www.ncbi.nlm.nih.gov/sra/PRJNA1048178).
+
 ### 3.1 Run the workflow
 
 Import the FASTQ file(s) that are to be analysed into Geneious. One way to do this is to click “Add”, followed by  “Import Files…” or “Import Folder…” and choose the FASTQ file(s). The imported files should then be visible in the left-hand panel in Geneious.
